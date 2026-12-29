@@ -6,14 +6,14 @@
     "@hookform/resolvers": "^5.9.1",
     "@react-native-community/datetimepicker": "9.1.0",
     "@tanstack/react-query": "^5.104.4",
-    "expo": "~57.0.31",
-    "expo-constants": "~57.0.22",
+    "expo": "~57.0.34",
+    "expo-constants": "~57.0.25",
     "expo-font": "~57.0.4",
-    "expo-linking": "~57.0.13",
+    "expo-linking": "~57.0.14",
     "expo-localization": "~57.0.2",
-    "expo-router": "~57.0.29",
+    "expo-router": "~57.0.32",
     "expo-secure-store": "~57.0.4",
-    "expo-splash-screen": "~57.0.10",
+    "expo-splash-screen": "~57.0.12",
     "expo-status-bar": "~57.0.1",
     "expo-symbols": "~57.0.3",
     "expo-web-browser": "~57.0.3",
@@ -30,7 +30,7 @@
     "react-native-svg": "15.15.4",
     "react-native-web": "~0.21.0",
     "react-native-worklets": "0.10.1",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@react-native/jest-preset": "0.86.3",
@@ -68,6 +68,9 @@
     "image-size": "2.0.4",
     "xcode": {
       "uuid": "11.1.1"
+    },
+    "@eslint/eslintrc": {
+      "js-yaml": "4.3.2"
     }
   },
   "jest": {
