@@ -7,6 +7,10 @@ plugins {
   id("info.solidsoft.pitest") version "1.19.0"
 }
 
+// Docker 29 rejects Testcontainers 1.21.2's default API 1.32.
+// Keep the Boot 3.x stack; 1.21.4 negotiates a supported Docker API.
+extra["testcontainers.version"] = "1.21.4"
+
 group = "com.yuuka"
 
 fun normalizeYuukaVersion(raw: String?): String? =
