@@ -30,7 +30,7 @@
     "react-native-svg": "15.15.4",
     "react-native-web": "~0.21.0",
     "react-native-worklets": "0.10.1",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@react-native/jest-preset": "0.86.3",
@@ -68,6 +68,9 @@
     "image-size": "2.0.4",
     "xcode": {
       "uuid": "11.1.1"
+    },
+    "@eslint/eslintrc": {
+      "js-yaml": "4.3.2"
     }
   },
   "jest": {
