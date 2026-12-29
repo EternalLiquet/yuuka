@@ -3,9 +3,13 @@ plugins {
   jacoco
   id("org.springframework.boot") version "3.5.3"
   id("io.spring.dependency-management") version "1.1.7"
-  id("com.diffplug.spotless") version "8.10.0"
+  id("com.diffplug.spotless") version "8.10.4"
   id("info.solidsoft.pitest") version "1.19.0"
 }
+
+// Docker 29 rejects Testcontainers 1.21.2's default API 1.32.
+// Keep the Boot 3.x stack; 1.21.4 negotiates a supported Docker API.
+extra["testcontainers.version"] = "1.21.4"
 
 group = "com.yuuka"
 
